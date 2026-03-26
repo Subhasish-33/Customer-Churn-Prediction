@@ -1,0 +1,16 @@
+{
+    "auc_roc": 0.9733372833654274,
+    "f1_score": 0.8409090909090909,
+    "best_params": {
+        "max_depth": 4,
+        "learning_rate": 0.03040504229474393,
+        "subsample": 0.8323570327458354,
+        "colsample_bytree": 0.5766465731179705,
+        "n_estimators": 140,
+        "scale_pos_weight": 3.968944099378882,
+        "random_state": 42,
+        "use_label_encoder": false,
+        "eval_metric": "logloss"
+    },
+    "trained_at": "2026-03-26 06:11:49.112330"
+}
